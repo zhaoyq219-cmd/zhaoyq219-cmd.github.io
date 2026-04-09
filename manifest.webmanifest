@@ -1,0 +1,21 @@
+{
+  "name": "30天减脂记录表 Pro",
+  "short_name": "减脂记录",
+  "start_url": "./weight_tracker_pwa.html",
+  "display": "standalone",
+  "background_color": "#fff6f8",
+  "theme_color": "#ea7fa7",
+  "description": "可以安装到手机主屏幕的减脂记录表，支持离线使用、本地保存、趋势图和备份。",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
